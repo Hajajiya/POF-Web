@@ -85,14 +85,10 @@ button {
   align-items: center;
   justify-content: space-between;
 }
-
-/* LOGO */
-
 .logo {
   font-size: 22px;
   font-weight: 800;
   letter-spacing: -1px;
-
   color: var(--white);
 }
 
@@ -101,7 +97,6 @@ button {
   margin-left: 3px;
   color: var(--primary);
 }
-
 
 .desktop-nav {
   display: flex;
@@ -140,7 +135,6 @@ button {
   width: 100%;
 }
 
-
 .nav-right {
   display: flex;
   align-items: center;
@@ -168,10 +162,8 @@ button {
   color: white;
 
   border: 0;
-
   padding: 5px;
 }
-
 
 .mobile-menu {
   display: flex;
@@ -225,12 +217,11 @@ button {
   position: absolute;
   inset: 0;
 
-  background:
-    linear-gradient(
-      180deg,
-      rgba(0, 0, 0, 0.1),
-      rgba(0, 0, 0, 0.75)
-    );
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.1),
+    rgba(0, 0, 0, 0.75)
+  );
 
   pointer-events: none;
 }
@@ -291,6 +282,7 @@ button {
 
 .hero-btn {
   display: inline-flex;
+
   align-items: center;
   justify-content: center;
 
@@ -315,12 +307,10 @@ button {
 .hero-btn:hover {
   background: var(--primary-light);
 
-  box-shadow:
-    0 10px 35px rgba(201, 162, 39, 0.25);
+  box-shadow: 0 10px 35px rgba(201, 162, 39, 0.25);
 
   transform: translateY(-2px);
 }
-
 
 .cars-section {
   max-width: 1400px;
@@ -397,8 +387,7 @@ button {
 .select-box:focus-within {
   border-color: var(--primary);
 
-  box-shadow:
-    0 0 0 1px rgba(201, 162, 39, 0.15);
+  box-shadow: 0 0 0 1px rgba(201, 162, 39, 0.15);
 }
 
 .search-box {
@@ -415,6 +404,7 @@ button {
   width: 100%;
 
   border: 0;
+
   outline: 0;
 
   color: white;
@@ -432,8 +422,10 @@ button {
 
 .select-box option {
   background: #111;
+
   color: white;
 }
+
 
 .results {
   color: #666;
@@ -446,6 +438,7 @@ button {
 .results strong {
   color: var(--primary);
 }
+
 
 .car-grid {
   display: grid;
@@ -479,6 +472,7 @@ button {
   transform: translateY(-5px);
 }
 
+
 .car-image {
   position: relative;
 
@@ -486,27 +480,26 @@ button {
 
   overflow: hidden;
 
-  background:
-    radial-gradient(
-      circle at center,
-      #202020 0%,
-      #141414 50%,
-      #0c0c0c 100%
-    );
+  background: radial-gradient(
+    circle at center,
+    #202020 0%,
+    #141414 50%,
+    #0c0c0c 100%
+  );
 }
 
 .car-image::after {
   content: "";
 
   position: absolute;
+
   inset: 0;
 
-  background:
-    linear-gradient(
-      180deg,
-      transparent 55%,
-      rgba(0, 0, 0, 0.35)
-    );
+  background: linear-gradient(
+    180deg,
+    transparent 55%,
+    rgba(0, 0, 0, 0.35)
+  );
 
   pointer-events: none;
 }
@@ -523,6 +516,7 @@ button {
 .car-card:hover .car-image img {
   transform: scale(1.05);
 }
+
 
 .offer {
   position: absolute;
@@ -546,8 +540,7 @@ button {
 
   border-radius: var(--radius-sm);
 
-  box-shadow:
-    0 5px 20px rgba(201, 162, 39, 0.25);
+  box-shadow: 0 5px 20px rgba(201, 162, 39, 0.25);
 }
 
 
@@ -563,6 +556,7 @@ button {
   height: 38px;
 
   display: grid;
+
   place-items: center;
 
   border: 1px solid rgba(255, 255, 255, 0.2);
@@ -590,6 +584,7 @@ button {
 
   border-color: var(--primary);
 }
+
 
 .car-content {
   padding: 24px;
@@ -641,6 +636,7 @@ button {
   margin: 12px 0 20px;
 }
 
+
 .specs {
   display: grid;
 
@@ -670,6 +666,7 @@ button {
 .specs svg {
   color: var(--primary);
 }
+
 
 .price-row {
   display: flex;
@@ -707,6 +704,7 @@ button {
   margin-bottom: 3px;
 }
 
+
 .book-btn {
   border: 1px solid var(--primary);
 
@@ -734,8 +732,7 @@ button {
 
   color: var(--primary);
 
-  box-shadow:
-    0 8px 25px rgba(201, 162, 39, 0.12);
+  box-shadow: 0 8px 25px rgba(201, 162, 39, 0.12);
 
   transform: translateY(-2px);
 }
@@ -755,6 +752,7 @@ button {
 .empty svg {
   color: var(--primary);
 }
+
 
 .footer {
   border-top: 1px solid #222;
@@ -809,6 +807,7 @@ button {
 
 .bg-primary {
   background: var(--primary);
+
   color: #000;
 }
 
@@ -834,6 +833,136 @@ button {
   background: var(--primary);
 }
 
+/* ========================================
+   PAGINATION
+======================================== */
+
+.pagination {
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  margin-top: 55px;
+
+  padding: 20px 0;
+}
+
+.pagination-numbers {
+  flex: 1;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 18px;
+}
+
+.pagination-btn {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #222;
+
+  border-radius: 8px;
+
+  background: #000;
+
+  color: #fff;
+
+  font-family: inherit;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.pagination-btn:hover {
+  background: #f5c518;
+
+  color: #000;
+
+  border-color: #f5c518;
+
+  box-shadow: 0 8px 25px rgba(245, 197, 24, 0.35);
+
+  transform: translateY(-2px);
+}
+
+.pagination-btn.active {
+  background: #f5c518;
+
+  color: #000;
+
+  border-color: #f5c518;
+
+  box-shadow: 0 6px 20px rgba(245, 197, 24, 0.3);
+}
+
+.pagination-btn.prev-next {
+  flex-shrink: 0;
+
+  background: #000;
+
+  color: #f5c518;
+
+  border: 1px solid #f5c518;
+
+  font-size: 20px;
+}
+
+.pagination-btn.prev-next:hover {
+  background: #f5c518;
+
+  color: #000;
+
+  border-color: #f5c518;
+
+  box-shadow: 0 8px 25px rgba(245, 197, 24, 0.35);
+}
+
+.pagination-btn:disabled {
+  opacity: 0.25;
+
+  cursor: not-allowed;
+
+  box-shadow: none;
+}
+
+.pagination-btn:disabled:hover {
+  background: #000;
+
+  color: #fff;
+
+  border-color: #222;
+
+  box-shadow: none;
+
+  transform: none;
+}
+
+/* ========================================
+   TABLET
+======================================== */
 
 @media (max-width: 1000px) {
   .desktop-nav {
@@ -851,30 +980,49 @@ button {
   .car-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .cars-section {
+    padding: 90px 25px;
+  }
+
+  .hero-content {
+    padding-left: 25px;
+    padding-right: 25px;
+  }
 }
 
 
-@media (max-width: 650px) {
+@media (max-width: 768px) {
   .nav-container {
+    height: 70px;
+
     padding: 0 20px;
+  }
+
+  .logo {
+    font-size: 20px;
   }
 
   .hero {
     min-height: 650px;
+
+    background-position: center;
   }
 
   .hero-content {
-    padding: 130px 20px 50px;
+    padding: 125px 20px 50px;
   }
 
   .hero h1 {
-    letter-spacing: -3px;
-
     font-size: clamp(48px, 14vw, 75px);
+
+    letter-spacing: -3px;
   }
 
   .hero-description {
     font-size: 13px;
+
+    max-width: 100%;
   }
 
   .cars-section {
@@ -885,8 +1033,16 @@ button {
     display: block;
   }
 
+  .section-heading h2 {
+    font-size: clamp(34px, 10vw, 52px);
+
+    letter-spacing: -2px;
+  }
+
   .section-heading p {
     margin-top: 20px;
+
+    max-width: 100%;
   }
 
   .filter-wrapper {
@@ -899,10 +1055,12 @@ button {
 
   .car-grid {
     grid-template-columns: 1fr;
+
+    gap: 20px;
   }
 
   .car-image {
-    height: 260px;
+    height: 280px;
   }
 
   .footer {
@@ -912,144 +1070,11 @@ button {
 
     gap: 25px;
   }
-}
 
-
-@media (max-width: 400px) {
-  .car-content {
-    padding: 18px;
-  }
-
-  .car-top h2 {
-    font-size: 20px;
-  }
-
-  .price-row {
-    align-items: center;
-  }
-
-  .book-btn {
-    padding: 10px 14px;
-  }
-  
-
-
-.pagination {
-  width: 100%;
-
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-
-  margin-top: 55px;
-  padding: 20px 0;
-}
-
-
-.pagination-numbers {
-  flex: 1;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  gap: 18px;
-}
-
-.pagination-btn {
-  width: 48px;
-  height: 48px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  border: 1px solid #222;
-  border-radius: 8px;
-
-  background: #000;
-  color: #fff;
-
-  font-family: inherit;
-
-  font-size: 15px;
-  font-weight: 700;
-
-  cursor: pointer;
-
-  transition:
-    background 0.3s ease,
-    color 0.3s ease,
-    border-color 0.3s ease,
-    box-shadow 0.3s ease;
-}
-
-.pagination-btn:hover {
-  background: #f5c518;
-  color: #000;
-
-  border-color: #f5c518;
-
-  box-shadow:
-    0 8px 25px
-    rgba(245, 197, 24, 0.35);
-}
-
-.pagination-btn.active {
-  background: #f5c518;
-  color: #000;
-
-  border-color: #f5c518;
-
-  box-shadow:
-    0 6px 20px
-    rgba(245, 197, 24, 0.3);
-}
-
-
-.pagination-btn.prev-next {
-  flex-shrink: 0;
-
-  background: #000;
-  color: #f5c518;
-
-  border: 1px solid #f5c518;
-
-  font-size: 20px;
-}
-
-.pagination-btn.prev-next:hover {
-  background: #f5c518;
-  color: #000;
-
-  border-color: #f5c518;
-
-  box-shadow:
-    0 8px 25px
-    rgba(245, 197, 24, 0.35);
-}
-
-
-.pagination-btn:disabled {
-  opacity: 0.25;
-  cursor: not-allowed;
-
-  box-shadow: none;
-}
-
-.pagination-btn:disabled:hover {
-  background: #000;
-  color: #fff;
-
-  border-color: #222;
-
-  box-shadow: none;
-}
-
-@media (max-width: 768px) {
 
   .pagination {
     margin-top: 40px;
+
     gap: 8px;
   }
 
@@ -1067,14 +1092,112 @@ button {
   .pagination-btn.prev-next {
     font-size: 17px;
   }
-
 }
 
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
 @media (max-width: 480px) {
+  .nav-container {
+    padding: 0 15px;
+  }
+
+  .hero {
+    min-height: 620px;
+  }
+
+  .hero-content {
+    padding: 120px 18px 45px;
+  }
+
+  .hero h1 {
+    font-size: clamp(42px, 14vw, 65px);
+
+    letter-spacing: -2.5px;
+  }
+
+  .hero-content > p:first-child {
+    font-size: 10px;
+
+    letter-spacing: 3px;
+  }
+
+  .hero-description {
+    font-size: 12px;
+
+    line-height: 1.6;
+
+    margin: 25px 0;
+  }
+
+  .hero-btn {
+    width: 100%;
+
+    padding: 15px 20px;
+  }
+
+  .cars-section {
+    padding: 55px 15px;
+  }
+
+  .section-heading {
+    margin-bottom: 30px;
+  }
+
+  .section-heading h2 {
+    font-size: 34px;
+  }
+
+  .search-box,
+  .select-box {
+    padding: 13px 14px;
+  }
+
+  .car-content {
+    padding: 18px;
+  }
+
+  .car-top {
+    gap: 10px;
+  }
+
+  .car-top h2 {
+    font-size: 20px;
+  }
+
+  .year {
+    font-size: 11px;
+  }
+
+  .description {
+    font-size: 11px;
+  }
+
+  .car-image {
+    height: 240px;
+  }
+
+  .price-row {
+    align-items: center;
+  }
+
+  .price-row strong {
+    font-size: 18px;
+  }
+
+  .book-btn {
+    padding: 10px 14px;
+
+    font-size: 10px;
+  }
+
 
   .pagination {
     margin-top: 35px;
+
     padding: 15px 0;
+
     gap: 5px;
   }
 
@@ -1092,10 +1215,38 @@ button {
   }
 
   .pagination-btn.prev-next {
+    width: 36px;
+    height: 36px;
+
     font-size: 15px;
   }
-
 }
 
 
+@media (max-width: 360px) {
+  .logo {
+    font-size: 18px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .pagination-btn {
+    width: 30px;
+    height: 30px;
+
+    font-size: 11px;
+  }
+
+  .pagination-btn.prev-next {
+    width: 32px;
+    height: 32px;
+
+    font-size: 14px;
+  }
+
+  .pagination-numbers {
+    gap: 3px;
+  }
 }
